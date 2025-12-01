@@ -1,0 +1,5 @@
+{
+  "name": "Kalendář Školka",
+  "description": "A shared calendar application for two users to track joint attendance, plan events, and analyze shared free time using Gemini AI.",
+  "requestFramePermissions": []
+}
