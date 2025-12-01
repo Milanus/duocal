@@ -1,18 +1,43 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# DuoCal 📅
 
-# Run and deploy your AI Studio app
+Spoločný kalendár pre dvoch - sleduj kedy je Jasmínka a Monička zaneprázdnená.
 
-This contains everything you need to run your app locally.
+## Funkcie
 
-## Run Locally
+- 📅 Mesačný prehľad kalendára
+- 👥 Sledovanie dostupnosti dvoch užívateľov
+- 📝 Poznámky k jednotlivým dňom
+- ☁️ Synchronizácia cez Supabase
+- 📱 Responzívny dizajn
 
-**Prerequisites:**  Node.js
+## Inštalácia
 
+```bash
+npm install
+```
 
-1. Install dependencies:
-   `npm install`
-2. Set the `supabase api key` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## Konfigurácia
+
+Vytvor `.env` súbor:
+
+```
+VITE_SUPABASE_URL=your_supabase_url
+VITE_SUPABASE_ANON_KEY=your_anon_key
+```
+
+## Spustenie
+
+```bash
+npm run dev
+```
+
+## Technológie
+
+- React + TypeScript
+- Vite
+- Tailwind CSS
+- Supabase
+
+## Autori
+
+Milan Schön
